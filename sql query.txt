@@ -1,0 +1,26 @@
+-- Total Movies vs TV Shows
+SELECT Type,
+       COUNT(*) AS Total
+FROM netflix
+GROUP BY Type;
+
+-- Top Genres
+SELECT Genre,
+       COUNT(*) AS Total
+FROM netflix
+GROUP BY Genre
+ORDER BY Total DESC;
+
+-- Highest IMDb Rating
+SELECT Title,
+       IMDb_Rating
+FROM netflix
+ORDER BY IMDb_Rating DESC
+LIMIT 10;
+
+-- Year-wise Content
+SELECT Release_Year,
+       COUNT(*) AS Total
+FROM netflix
+GROUP BY Release_Year
+ORDER BY Release_Year;
